@@ -4,7 +4,8 @@ This is a web application that allows users to control media volume using hand g
 The project uses a machine learning model trained with Teachable Machine and runs directly in the browser using TensorFlow.js.
 
 ## Live Demo
-Website Link: https://naveen-volume-adjust-using-video-gest.netlify.app/
+Try the project here
+👉 https://naveen-volume-adjust-using-video-gest.netlify.app/
 
 ## How it Works
 
